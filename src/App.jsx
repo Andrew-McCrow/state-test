@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { CounterContext } from "./CounterContext";
-import CounterDisplay from "./CounterDisplay";
-import CounterButtons from "./CounterButtons";
+import CounterDisplay from "./components/CounterDisplay";
+import CounterButtons from "./components/CounterButtons";
 
 export default function App() {
   const [count, setCount] = useState(0);
