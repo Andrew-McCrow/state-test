@@ -10,12 +10,12 @@ export default function App() {
   const decrement = () => setCount((c) => c - 1);
 
   return (
-    <CounterContext.Provider value={{ count, increment, decrement }}>
+    <CounterContext value={{ count, increment, decrement }}>
       <div style={{ padding: "20px", fontFamily: "sans-serif" }}>
         <h1>React Context Counter</h1>
         <CounterDisplay />
         <CounterButtons />
       </div>
-    </CounterContext.Provider>
+    </CounterContext>
   );
 }
